@@ -33,7 +33,7 @@ export default function Page() {
 
         {/* Headline */}
         <h1 className="mb-5 max-w-3xl text-3xl font-bold leading-tight text-white sm:text-5xl lg:text-6xl">
-          Mizoram&rsquo;s Local Business Directory
+          Mizoram&rsquo;s Local Businesses &amp; Workers
           <span className="text-emerald-400"> — Coming Soon</span>
         </h1>
 
