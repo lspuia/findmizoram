@@ -40,24 +40,33 @@ export default function Page() {
         {/* Subheadline */}
         <p className="mb-8 max-w-2xl text-lg leading-relaxed text-emerald-200 sm:text-xl">
           Discover restaurants, hotels, shops, and services across Aizawl and
-          all of Mizoram
+          all of Mizoram &mdash; and find skilled workers and daily labour
+          when you need them
         </p>
 
         {/* Description */}
-        <p className="mb-10 max-w-lg text-sm leading-relaxed text-emerald-300/80 sm:text-base">
-          FindMizoram is the definitive local business directory for Mizoram.
-          Browse verified listings across all 11 districts — from bustling
+        <p className="mb-4 max-w-lg text-sm leading-relaxed text-emerald-300/80 sm:text-base">
+          FindMizoram brings Mizoram&rsquo;s businesses and workforce together
+          in one place. Browse verified listings across all 11 districts — from bustling
           Aizawl eateries to boutique stays in Champhai — with contact details,
           directions, and real community reviews.
         </p>
 
+        <p className="mb-10 max-w-lg text-sm leading-relaxed text-emerald-300/80 sm:text-base">
+          Alongside those businesses, you&rsquo;ll find the people who keep
+          Mizoram running: electricians, plumbers, carpenters, masons, drivers,
+          and daily-wage workers, each listing their skills so households and
+          businesses can hire dependable help nearby.
+        </p>
+
         {/* Category chips */}
-        <div className="grid w-full max-w-2xl grid-cols-1 gap-3 sm:grid-cols-3">
+        <div className="grid w-full max-w-2xl grid-cols-1 gap-3 sm:grid-cols-2">
           {(
             [
               ["🏪", "Restaurants & Cafes"],
               ["🏨", "Hotels & Homestays"],
               ["🛍️", "Shops & Services"],
+              ["🛠️", "Skilled & Daily Workers"],
             ] as const
           ).map(([icon, label]) => (
             <div

@@ -11,12 +11,14 @@ const geist = Geist({
 export const metadata: Metadata = {
   title: "findmizoram.com — Coming Soon",
   description:
-    "Mizoram's local business directory. Find restaurants, hotels, shops and services across Aizawl and Mizoram.",
+    "Mizoram's local business directory. Find restaurants, hotels, shops and services across Aizawl and Mizoram, and hire skilled workers and daily labour near you.",
   keywords: [
     "Mizoram business directory",
     "Aizawl restaurants",
     "hotels in Mizoram",
     "local businesses Mizoram",
+    "skilled workers Mizoram",
+    "daily labour Aizawl",
   ],
 };
 
